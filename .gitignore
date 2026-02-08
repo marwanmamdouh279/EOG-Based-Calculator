@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+
+# ML / Signals
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
